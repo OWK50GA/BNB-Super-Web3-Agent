@@ -14,7 +14,7 @@ Any changes you make to your deployed app will be automatically pushed to this r
 
 Your project is live at:
 
-**[https://vercel.com/okeyamys-projects/v0-chat-ui-with-vibration](https://vercel.com/okeyamys-projects/v0-chat-ui-with-vibration)**
+**[https://bsc-copilot.vercel.app/](https://bsc-copilot.vercel.app/) **
 
 ## Build your app
 
